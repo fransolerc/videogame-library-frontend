@@ -1,6 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { StatisticsComponent } from './statistics.component';
-import { StatisticsService } from '../core/services/statistics.service';
 import { AuthService } from '../core/services/auth.service';
 import { LibraryService } from '../core/services/library.service';
 import { GameService } from '../core/services/game.service';
@@ -12,17 +11,6 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 describe('StatisticsComponent', () => {
   let component: StatisticsComponent;
   let fixture: ComponentFixture<StatisticsComponent>;
-
-  // Mocks
-  const mockStatisticsService = {
-    getUserStatistics: () => of({
-      favoriteGenres: [],
-      favoritePlatforms: [],
-      favoriteReleaseYears: [],
-      totalGames: 0,
-      averageRating: 0
-    })
-  };
 
   const mockAuthService = {
     getUserId: () => 'user123'
@@ -45,7 +33,6 @@ describe('StatisticsComponent', () => {
         BrowserAnimationsModule // Needed for ngx-charts
       ],
       providers: [
-        { provide: StatisticsService, useValue: mockStatisticsService },
         { provide: AuthService, useValue: mockAuthService },
         { provide: LibraryService, useValue: mockLibraryService },
         { provide: GameService, useValue: mockGameService }

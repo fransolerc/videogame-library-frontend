@@ -54,7 +54,6 @@ Check the exact schematic names in `https://angular.dev/reference/migrations`.
 
 Known debt:
 
-- `StatisticsService` appears unused (statistics are computed client-side in `StatisticsComponent`) and points to an analytics service on `:8081` that is not part of this stack. Confirm and delete.
 - `@angular/animations` and `platform-browser-dynamic` are deprecated; they are only kept because `@swimlane/ngx-charts` requires them.
 
 ## Commits
