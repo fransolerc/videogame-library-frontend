@@ -1,5 +1,7 @@
 # Videogame Library Frontend
 
+[![CI](https://github.com/fransolerc/videogame-library-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/fransolerc/videogame-library-frontend/actions/workflows/ci.yml)
+
 Responsive web application to discover video games and manage a personal library. Built with Angular (standalone components, zoneless change detection) on top of the REST API in [videogame-library-backend](https://github.com/fransolerc/videogame-library-backend).
 
 ## Features
