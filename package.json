@@ -24,8 +24,8 @@
   "packageManager": "npm@11.6.2",
   "overrides": {
     "@angular/animations": "22.0.6",
-    "@angular/common": "22.0.6",
-    "@angular/core": "22.0.6",
+    "@angular/common": "22.1.1",
+    "@angular/core": "22.1.0",
     "@angular/forms": "22.0.6",
     "@angular/platform-browser": "22.0.6",
     "@angular/platform-browser-dynamic": "22.0.6",
@@ -34,12 +34,12 @@
   "dependencies": {
     "@angular/animations": "22.0.6",
     "@angular/cdk": "22.0.4",
-    "@angular/common": "22.0.6",
-    "@angular/compiler": "22.0.6",
-    "@angular/core": "22.0.6",
+    "@angular/common": "22.1.1",
+    "@angular/compiler": "22.1.0",
+    "@angular/core": "22.1.0",
     "@angular/forms": "22.0.6",
     "@angular/platform-browser": "22.0.6",
-    "@angular/router": "22.0.6",
+    "@angular/router": "22.2.1",
     "@justinribeiro/lite-youtube": "^1.9.0",
     "@swimlane/ngx-charts": "^20.5.0",
     "@tailwindcss/postcss": "^4.3.5",
@@ -49,12 +49,12 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@angular/build": "^22.0.6",
-    "@angular/cli": "22.0.6",
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "22.0.6",
     "@vitest/coverage-v8": "^4.0.18",
     "jsdom": "^27.1.0",
     "typescript": "~6.0.3",
-    "vitest": "^4.0.8"
+    "vitest": "^4.1.11"
   }
 }
